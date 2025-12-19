@@ -1,0 +1,8 @@
+<library path="my_global_planner">
+  <class
+    name="my_global_planner/MyGlobalPlanner"
+    type="my_global_planner::MyGlobalPlanner"
+    base_class_type="nav2_core::GlobalPlanner">
+    <description>Custom global planner</description>
+  </class>
+</library>
